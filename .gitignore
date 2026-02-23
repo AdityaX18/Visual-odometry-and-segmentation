@@ -1,0 +1,7 @@
+*.pth
+*.mp4
+*.svo
+__pycache__/
+.DS_Store
+env/
+terrasentia_frames/
